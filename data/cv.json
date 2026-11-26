@@ -5,14 +5,14 @@
     "telefon": "+45 53 30 64 71",
     "email": "frederikhedelund@gmail.com"
   },
-  "profilTekst": "Softwareudvikler og teknisk specialist med erfaring inden for C#/.NET, cloud-native arkitektur, distribuerede systemer og systemintegration. Kombinerer en stærk teknisk profil med ledelseserfaring og operationel forståelse fra Forsvaret. Arbejder struktureret med komplekse problemstillinger og trives i tværfaglige miljøer",
+  "profilTekst": "Cyber Systems Engineer og softwareudvikler med erfaring inden for C#/.NET, cloud-native arkitektur, distribuerede systemer og systemintegration. Kombinerer en stærk teknisk profil med ledelseserfaring og operationel forståelse fra Forsvaret, og omsætter tekniske muligheder til løsninger, der virker i praksis. Trives i tværfaglige miljøer, hvor der skal skabes noget nyt.",
   "erfaring": [
     {
       "firma": "Forsvaret",
       "lokation": "Danmark",
       "stilling": "Cyber Systems Engineer",
       "periode": "August 2026 - Nu",
-      "beskrivelse": "Arbejder i krydsfeltet mellem softwareudvikling, cyber og tekniske systemer. Bidrager til analyse, udvikling, integration og afprøvning af tekniske løsninger i et tværfagligt miljø."
+      "beskrivelse": "Løser komplekse tekniske problemstillinger i krydsfeltet mellem cyber, software og tekniske systemer. Designer arkitektur med fokus på åbne standarder og interoperabilitet, og driver løsninger fra idé og analyse til udvikling, integration og afprøvning. "
     },
     {
       "firma": "EWII",
